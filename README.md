@@ -70,4 +70,6 @@ Note: Sneaking in without a Smoke Bomb, or speaking to the dragon without the Am
 - `fight()` handles combat with the `random` module
 - `if / elif / else` creates the story branches
 
+## Gameplay Tips
 
+Choose Warrior for higher health and strength, Mage for higher mana, or Rogue for balanced stats. Talk to Elder Mira and Bram to learn more about your quest before exploring other locations.
